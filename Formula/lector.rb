@@ -2,30 +2,30 @@
 class Lector < Formula
   desc "Screen reader for Unix-like terminals"
   homepage "https://github.com/n0ot/lector"
-  version "0.5.2"
+  version "0.5.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/n0ot/lector/releases/download/v0.5.2/lector-aarch64-apple-darwin.tar.gz"
-      sha256 "7a0b97eb4cd7517b6cd8020421a7edb9b372dfb7d599508265ff6c6258f7484e"
+      url "https://github.com/n0ot/lector/releases/download/v0.5.3/lector-aarch64-apple-darwin.tar.gz"
+      sha256 "cd67dead2ea9583a0c551993bb30d5e3cdbb67f9460fd47a67171f84ca8b48d1"
     end
 
     on_intel do
-      url "https://github.com/n0ot/lector/releases/download/v0.5.2/lector-x86_64-apple-darwin.tar.gz"
-      sha256 "fec8b9163cb2c5451da7ada6efc747923e9117216673b711a49528190d4da805"
+      url "https://github.com/n0ot/lector/releases/download/v0.5.3/lector-x86_64-apple-darwin.tar.gz"
+      sha256 "738c1a87949cdf048fcbe6989ccc735da68b27ce2210ca7bed81556d72742b26"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/n0ot/lector/releases/download/v0.5.2/lector-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1a18069f58711f3ecab17d9c71e86cae58993b5d099fad1e7f24ae3cd9df0b01"
+      url "https://github.com/n0ot/lector/releases/download/v0.5.3/lector-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "45fa49a1bf998ca7301d2e3844603f09b33ea088c3a3eac3dbde58a9deb55421"
     end
 
     on_intel do
-      url "https://github.com/n0ot/lector/releases/download/v0.5.2/lector-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "26d9de0e80a93b85d09287e4e06664073c5ff64bedad4e0233d50db9e8fc6a60"
+      url "https://github.com/n0ot/lector/releases/download/v0.5.3/lector-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e352a80cc50ac83eac29695e4f12bd5681728eeeea0704697fd5a957790790f2"
     end
   end
 
